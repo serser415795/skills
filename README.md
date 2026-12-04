@@ -6,7 +6,7 @@
 
 | Skill | 用途 |
 | --- | --- |
-| [apple-style-product-website](./apple-style-product-website/SKILL.md) | 对齐苹果官网的简约高级感，从产品图片、开场视频、网站框架搭建品牌/产品官网：Hero 视频首屏、滚动驱动逐帧动画、产品揭晓广告标语、按产品外观定调全站配色。 |
+| [premium-product-website](./premium-product-website/SKILL.md) | 简约高级感的品牌/产品官网搭建：从产品图片、开场视频、网站框架出发，做 Hero 视频首屏、滚动驱动逐帧动画、产品揭晓广告标语、按产品外观定调全站配色。 |
 
 ## 使用方式
 
